@@ -64,13 +64,7 @@ Open Xcode and let it load additional libraries
         4.  The Android Studio Setup Wizard guides you through the rest
             of the setup, which includes downloading Android SDK
             components that are required for development.
-
-> ![](media/image1.png)
-
-5.  When we open and select the default settings, Android Studio will
-    start to download the required libraries as shown below.
-
-> ![](media/image2.png)![](media/image3.png)
+        5.  When we open and select the default settings, Android Studio will start to download the required libraries as shown below.
 
   - **Install
     [<span class="underline">HomeBrew</span>](https://brew.sh/)**
@@ -81,67 +75,51 @@ Open Xcode and let it load additional libraries
         1.  Open Terminal
             
             1.  Run following command:
-
-> ruby -e "$(curl -fsSL
-> https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
-  - **Install Node & NPM**
-    
+            ```cmd
+            ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+            ```
+  - **Install Node & NPM** 
       - Node is a javascript run-time environment.
-    
       - npm is the node package manager. Required as Appium is a node
         application.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-            
-            2.  brew install node
-
-> npm -g upgrade npm
+            ```cmd
+            brew install node
+            npm -g upgrade npm
+            ```
 
   - **Install JAVA & SetUp JAVA\_HOME**
-    
       - As we’ll be writing our tests in Java, we need the Java
         Development Kit (JDK)
-        
         1.  Download the JDK, jdk-8u181-macosx-x64.dmg, from this link:
             <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>.
-        
-        2.  Then double click the JDK and follow through all the
-            installation steps.
-    
+        2.  Then double click the JDK and follow through all the installation steps.
       - Setup JAVA\_HOME in .bash\_profile
         
         1.  Find the location of where the JDK was installed by entering
             the following into terminal:
-
-> /usr/libexec/java\_home --v
-
-2.  The terminal output should be along the lines of
-
-> /Library/Java/JavaVirtualMachines/jdk1.8.0\_171.jdk/Contents/Home
-
-3.  Next edit your bash\_profile by editing it in vim editor. Type the
-    following into terminal:
-
-> vim \~/.bash\_profile
-> 
-> Press the ‘i’ key to enter insert mode then move the cursor to a new
-> line and add the following lines
-> 
-> export JAVA\_HOME=\[path of your java home\]
-> 
-> export PATH=$JAVA\_HOME/bin:$PATH
-> 
-> For Example:
-> 
-> Press the ‘esc’ key and then type ‘:wq’ and press enter to save and
-> quit vim.
-> 
-> source .bash\_profile
-
-4.  Restart Terminal to pick up the new .bash\_profile settings.
+            ```cmd
+            /usr/libexec/java\_home --v
+            ```
+        2.  The terminal output should be along the lines of
+            ```cmd
+            /Library/Java/JavaVirtualMachines/jdk1.8.0\_171.jdk/Contents/Home
+            ```
+        3.  Next edit your bash\_profile by editing it in vim editor. Type the following into terminal:
+            ```cmd
+            vim \~/.bash\_profile
+            ```
+            > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
+            ```shell
+            export JAVA\_HOME=\[path of your java home\]
+            export PATH=$JAVA\_HOME/bin:$PATH
+            ```
+            > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
+            ```cmd
+            source .bash\_profile
+            ```
+        4.  Restart Terminal to pick up the new .bash\_profile settings.
 
 <!-- end list -->
 
@@ -151,185 +129,131 @@ Open Xcode and let it load additional libraries
         
         1.  Edit your bash\_profile by editing it in vim editor. Type
             the following into terminal:
-
-> vim \~/.bash\_profile
-> 
-> Press the ‘i’ key to enter insert mode then move the cursor to a new
-> line and add the following lines
-> 
-> export ANDROID\_HOME=$HOME/Library/Android/sdk
-> 
-> export PATH=$PATH:$ANDROID\_HOME/platform-tools:$PATH
-> 
-> export PATH=$ANDROID\_HOME/tools:$PATH
-> 
-> For Example:
-> 
-> ![](media/image4.jpeg)
-> 
-> Press the ‘esc’ key and then type ‘:wq’ and press enter to save and
-> quit vim.
-> 
-> source .bash\_profile
-
-2.  Restart Terminal to pick up the new .bash\_profile settings.
+            ```cmd
+            vim \~/.bash\_profile
+            ```
+            > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
+            ```shell
+            export ANDROID\_HOME=$HOME/Library/Android/sdk
+            export PATH=$PATH:$ANDROID\_HOME/platform-tools:$PATH
+            export PATH=$ANDROID\_HOME/tools:$PATH
+            ```
+            > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
+            ```cmd 
+            source .bash\_profile
+            ```
+        2.  Restart Terminal to pick up the new .bash\_profile settings.
 
 <!-- end list -->
 
   - **Install Carthage**
-    
       - Dependency manager. Required by WebDriverAgent.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-            
-            2.  brew install carthage
-            
-            3.  sudo xcode-select -s
-                /Applications/Xcode.app/Contents/Developer
-
-> npm install -g webpack
-
+            ```cmd
+            brew install carthage
+            sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+            npm install -g webpack
+            ```
   - **Install libimobiledevice**
-    
       - In order to run our tests on real devices, we need to
         install **libimobiledevice dependency.**
-        
         1.  Open Terminal
-            
             1.  Run following command:
-
-> brew install libimobiledevice
-
+            ```cmd
+            brew install libimobiledevice
+            ```
   - **Install authorize-ios**
-    
       - [authorize-ios](https://github.com/appium/authorize-ios) is a
         utility which pre-authorizes to run UIAutomation scripts on iOS
         devices. We need this tool for running our tests on real
         devices.
-        
         1.  Open Terminal
-            
-            1.  Run following command:brew install ios-deploy
-
-> npm install -g authorize-ios
-
+            1.  Run following command:
+            ```cmd
+            npm install -g authorize-ios
+            ```
   - **Install ios-deploy**
-    
       - [ios-deploy](https://github.com/ios-control/ios-deploy) is a
         small utility to install and debug iPhone apps from the command
         line, without using Xcode.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-
-> brew install ios-deploy
-
+            ```cmd
+            brew install ios-deploy
+            ```
   - **Install ideviceinstaller**
-    
       - [ideviceinstaller](https://github.com/libimobiledevice/ideviceinstaller)
         is a tool to interact with the installation\_proxy of an iOS
         device allowing to install, upgrade, uninstall, archive, restore
         and enumerate installed or archived apps. Required to run tests
         on real devices.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-
-> brew install ideviceinstaller
-
+            ```cmd
+            brew install ideviceinstaller
+            ```
   - **Install ios\_webkit\_debug\_proxy**
-    
       - Appium uses this tool to access web views on real iOS devices.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-
-> brew install ios-webkit-debug-proxy
-
+            ```cmd
+            brew install ios-webkit-debug-proxy
+            ```
   - **Install Appium**
-    
       - Appium is an open source test automation framework for use with
         native, hybrid and mobile web apps. It drives iOS, Android and
         Windows mobile apps using the WebDriver protocol.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-            
-            2.  npm install -g appium
-
-> npm install -g appium-doctor
-
+            ```cmd
+            npm install -g appium
+            npm install -g appium-doctor
+            ```
   - **Setup WebDriverAgent**
-    
-    1.  > Open Terminal
-        
+    1.  Open Terminal
         1.  Run following command:
-        
-        2.  cd
-            /usr/local/lib/node\_modules/appium/node\_modules/appium-webdriveragent/
-        
-        3.  mkdir -p Resources/WebDriverAgent.bundle
-        
-        4.  ./Scripts/bootstrap.sh -d
-
-> Open .
-
-2.  > Once Finder Open, Double click WebDriverAgent.xcodeproj to open it
-    > in Xcode.
-    
-    1.  Select **WebDriverAgentLib** \> **General**
-        
+        ```cmd
+        cd /usr/local/lib/node\_modules/appium/node\_modules/appium-webdriveragent/
+        mkdir -p Resources/WebDriverAgent.bundle
+        ./Scripts/bootstrap.sh -d
+        Open .
+        ```
+    2.  Once Finder Open, Double click WebDriverAgent.xcodeproj to open it in Xcode.
+      1.  Select **WebDriverAgentLib** \> **General**  
         1.  Select **Automatically manage signing**
-        
         2.  Select **Team** and select **Apple Developer Account** from
             Drop Down.
-    
-    2.  Select **WebDriverAgentRunner** \> **General**
-        
+      2.  Select **WebDriverAgentRunner** \> **General**  
         1.  Select **Automatically manage signing**
-        
         2.  Select **Team** and select **Apple Developer Account** from
             Drop Down.
-    
-    3.  Build the code
-
-Add device to Apple Developer Account if not already added.
+      3.  Build the code
+      > Add device to Apple Developer Account if not already added.
 
   - **Install Maven**
-    
       - Maven is a tool used for building and managing Java-based
         projects.
-        
         1.  Open Terminal
-            
             1.  Run following command:
-
-> brew install maven
-
+            ```cmd
+            brew install maven
+            ```
   - Setup MAVEN PATH in .bash\_profile
-    
     1.  Edit your bash\_profile by editing it in vim editor. Type the
         following into terminal:
-
-> vim \~/.bash\_profile
-> 
-> Press the ‘i’ key to enter insert mode then move the cursor to a new
-> line and add the following lines
-> 
-> export PATH=$PATH:/opt/apache-maven/bin:$PATH
-> 
-> Press the ‘esc’ key and then type ‘:wq’ and press enter to save and
-> quit vim.
-> 
-> source .bash\_profile
-
-2.  Restart Terminal to pick up the new .bash\_profile settings.
+        ```cmd
+        vim \~/.bash\_profile
+        ```
+        > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
+        ```shell
+        export PATH=$PATH:/opt/apache-maven/bin:$PATH
+        ```
+        > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
+        ```cmd
+        source .bash\_profile
+        ```
+    2.  Restart Terminal to pick up the new .bash\_profile settings.
 
 <!-- end list -->
 
