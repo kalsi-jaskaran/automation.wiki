@@ -110,7 +110,7 @@ Open Xcode and let it load additional libraries
             ```
             > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
             ```shell
-            export JAVA\_HOME=\[path of your java home\]
+            export JAVA_HOME=[path of your java home]
             export PATH=$JAVA_HOME/bin:$PATH
             ```
             > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
@@ -220,10 +220,12 @@ Open Xcode and let it load additional libraries
     2.  Once Finder Open, Double click WebDriverAgent.xcodeproj to open it in Xcode.
       1.  Select **WebDriverAgentLib** \> **General**  
         1.  Select **Automatically manage signing**
+
         2.  Select **Team** and select **Apple Developer Account** from
             Drop Down.
       2.  Select **WebDriverAgentRunner** \> **General**  
         1.  Select **Automatically manage signing**
+
         2.  Select **Team** and select **Apple Developer Account** from
             Drop Down.
       3.  Build the code
