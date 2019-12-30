@@ -1,5 +1,3 @@
-# Automation Setup - Mac OS
-
 Step-By-Step instructions guide to setup Mac for mobile Automation.
 
 ## Required Softwares:
