@@ -1,3 +1,5 @@
+# Automation Setup - Mac OS
+
 Step-By-Step instructions guide to setup Mac for mobile Automation.
 
 ## Required Softwares:
@@ -218,17 +220,15 @@ Open Xcode and let it load additional libraries
         Open .
         ```
     2.  Once Finder Open, Double click WebDriverAgent.xcodeproj to open it in Xcode.
-      1.  Select **WebDriverAgentLib** \> **General**  
-        1.  Select **Automatically manage signing**
-
-        2.  Select **Team** and select **Apple Developer Account** from
+        1.  Select **WebDriverAgentLib** \> **General**  
+            1.  Select **Automatically manage signing**
+            2.  Select **Team** and select **Apple Developer Account** from
             Drop Down.
-      2.  Select **WebDriverAgentRunner** \> **General**  
-        1.  Select **Automatically manage signing**
-
-        2.  Select **Team** and select **Apple Developer Account** from
+        2.  Select **WebDriverAgentRunner** \> **General**  
+            1.  Select **Automatically manage signing**
+            2.  Select **Team** and select **Apple Developer Account** from
             Drop Down.
-      3.  Build the code
+    3.  Build the code
       > Add device to Apple Developer Account if not already added.
 
   - **Install Maven**
