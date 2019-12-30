@@ -98,24 +98,24 @@ Open Xcode and let it load additional libraries
         1.  Find the location of where the JDK was installed by entering
             the following into terminal:
             ```cmd
-            /usr/libexec/java\_home --v
+            /usr/libexec/java_home --v
             ```
         2.  The terminal output should be along the lines of
             ```cmd
-            /Library/Java/JavaVirtualMachines/jdk1.8.0\_171.jdk/Contents/Home
+            /Library/Java/JavaVirtualMachines/jdk1.8.0_171.jdk/Contents/Home
             ```
         3.  Next edit your bash\_profile by editing it in vim editor. Type the following into terminal:
             ```cmd
-            vim \~/.bash\_profile
+            vim ~/.bash_profile
             ```
             > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
             ```shell
             export JAVA\_HOME=\[path of your java home\]
-            export PATH=$JAVA\_HOME/bin:$PATH
+            export PATH=$JAVA_HOME/bin:$PATH
             ```
             > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
             ```cmd
-            source .bash\_profile
+            source .bash_profile
             ```
         4.  Restart Terminal to pick up the new .bash\_profile settings.
 
@@ -128,17 +128,17 @@ Open Xcode and let it load additional libraries
         1.  Edit your bash\_profile by editing it in vim editor. Type
             the following into terminal:
             ```cmd
-            vim \~/.bash\_profile
+            vim ~/.bash_profile
             ```
             > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
             ```shell
-            export ANDROID\_HOME=$HOME/Library/Android/sdk
-            export PATH=$PATH:$ANDROID\_HOME/platform-tools:$PATH
-            export PATH=$ANDROID\_HOME/tools:$PATH
+            export ANDROID_HOME=$HOME/Library/Android/sdk
+            export PATH=$PATH:$ANDROID_HOME/platform-tools:$PATH
+            export PATH=$ANDROID_HOME/tools:$PATH
             ```
             > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
             ```cmd 
-            source .bash\_profile
+            source .bash_profile
             ```
         2.  Restart Terminal to pick up the new .bash\_profile settings.
 
@@ -212,7 +212,7 @@ Open Xcode and let it load additional libraries
     1.  Open Terminal
         1.  Run following command:
         ```cmd
-        cd /usr/local/lib/node\_modules/appium/node\_modules/appium-webdriveragent/
+        cd /usr/local/lib/node_modules/appium/node_modules/appium-webdriveragent/
         mkdir -p Resources/WebDriverAgent.bundle
         ./Scripts/bootstrap.sh -d
         Open .
@@ -241,7 +241,7 @@ Open Xcode and let it load additional libraries
     1.  Edit your bash\_profile by editing it in vim editor. Type the
         following into terminal:
         ```cmd
-        vim \~/.bash\_profile
+        vim ~/.bash_profile
         ```
         > Press the ‘i’ key to enter insert mode then move the cursor to a new line and add the following lines
         ```shell
@@ -249,7 +249,7 @@ Open Xcode and let it load additional libraries
         ```
         > Press the ‘esc’ key and then type ‘:wq’ and press enter to save and quit vim.
         ```cmd
-        source .bash\_profile
+        source .bash_profile
         ```
     2.  Restart Terminal to pick up the new .bash\_profile settings.
 
