@@ -53,7 +53,7 @@ replace **10.3** with the version of MariaDB you intend to install.
     ```
     Grant Replication to slave.
     ```sql
-    grant replication slave on *.* to mysql_replica_thirdeyeuser@'%' identified by 'replica-password';
+    GRANT REPLICATION SLAVE ON *.* TO mysql_replica_thirdeyeuser@'%' IDENTIFIED BY 'replica-password';
     ```
     Result: 
     ```txt
@@ -61,7 +61,7 @@ replace **10.3** with the version of MariaDB you intend to install.
     ```
     Flush Privileges:
     ```sql
-    flush privileges;
+    FLUSH PRIVILEGES;
     ```
     Result: 
     ```text
@@ -150,17 +150,17 @@ sudo ufw allow 3306
     ```
 - Check of process list on the master should also display connections from slave servers.
     ```sql
-    select ID,user,host,db,command,time,state from information_schema.processlist order by time desc limit 5;
+    SELECT ID,user,host,db,command,time,state FROM information_schema.processlist ORDER BY time DESC LIMIT 5;
     ```
 
 ## **Step 5: Restore database from Dump.**
-- Syntex: 
+- Syntax: 
     ```cmd
     mysql -u username -p password db_name < file.sql
     ```
 
-## ** Step6: Create New User**
-- Syntex:
+## **Step 6: Create New User**
+- Syntax:
     ```sql
     CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
     GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
