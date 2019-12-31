@@ -1,5 +1,3 @@
-# **How to Configure MariaDB Replication on Ubuntu 18.04**
-
 Make sure uninstall MariaDB if already on system.
 
   - Run Following commands:
@@ -33,8 +31,8 @@ replace **10.3** with the version of MariaDB you intend to install.
     ```
 
 2.  Set root password when prompted
-    - New password for the MariaDB "root" user: **rIsMANcYONDIONeI**
-    - Repeat password for the MariaDB "root" user: **rIsMANcYONDIONeI**
+    - New password for the MariaDB "root" user: **root-password**
+    - Repeat password for the MariaDB "root" user: **root-password**
 
 ## **Step 2: Configure MariaDB Master Server**
 - Once MariaDB is installed on both servers, login to **Node 1 (Master node)** change Listening address to the actual IP address of the server.
@@ -51,11 +49,11 @@ replace **10.3** with the version of MariaDB you intend to install.
 - Create a database replication user
     ```cmd
     mysql -u root -p
-    Enter password: rIsMANcYONDIONeI
+    Enter password: [root-password]
     ```
     Grant Replication to slave.
     ```sql
-    grant replication slave on *.* to mysql_replica_thirdeyeuser@'%' identified by 'icIThedThErEFORe';
+    grant replication slave on *.* to mysql_replica_thirdeyeuser@'%' identified by 'replica-password';
     ```
     Result: 
     ```txt
@@ -127,7 +125,7 @@ sudo ufw allow 3306
     ```
     ```sql
     CHANGE MASTER TO MASTER_HOST='2607:f798:f:903::ff',MASTER_USER='mysql_replica_thirdeyeuser',
-    MASTER_PASSWORD='icIThedThErEFORe',
+    MASTER_PASSWORD='replica-password',
     MASTER_LOG_FILE='mariadb-bin.000003',
     MASTER_LOG_POS=344;
     ```
@@ -170,7 +168,7 @@ sudo ufw allow 3306
     ```
 - Example:
     ```sql
-    CREATE USER 'thirdeyedbauser'@'2607:f798:f:903::ff' IDENTIFIED BY 'striTImoUsEncery';
+    CREATE USER 'thirdeyedbauser'@'2607:f798:f:903::ff' IDENTIFIED BY 'user-password';
     GRANT ALL PRIVILEGES ON * . * TO 'thirdeyedbauser'@'2607:f798:f:903::ff';
     FLUSH PRIVILEGES;
     ```
