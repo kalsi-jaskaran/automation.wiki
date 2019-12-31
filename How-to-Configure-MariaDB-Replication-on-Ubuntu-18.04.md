@@ -12,11 +12,10 @@ Make sure uninstall MariaDB if already on system.
 We have two nodes which will be used for setting up MariaDB Master-Slave
 replication. The first node will act as Master node, while the second
 being a Slave.
-
-> Node 1: 2607:f798:f:903::ff
-
-> Node 2: \<slave ipv6\>
-
+```txt
+Node 1: 2607:f798:f:903::ff
+Node 2: <slave ipv6>
+```
 The version of MariaDB used in this demonstration is **v10.3.** You can
 replace **10.3** with the version of MariaDB you intend to install.
 
